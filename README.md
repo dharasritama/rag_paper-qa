@@ -22,7 +22,7 @@ the answer.
 ## Evaluation
 21 answerable questions (each tied to a known paper and page) and 5 unanswerable ones.
 Questions were drafted by an LLM from random chunks and filtered by hand.
-[I verified N reference answers manually.]
+I manually checked a few reference answers and citations against the PDFs.
 
 | Setting | Paper hit | Page hit |
 |---|---|---|
