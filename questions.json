@@ -1,0 +1,184 @@
+[
+  {
+    "question": "What dropout rate was used for ProtTXL and ProtTXL-BFD models?",
+    "answerable": true,
+    "expected_paper": "ProtTrans_Toward_Understanding_the_Language_of_Life_Through_Self-Supervised_Learning.pdf",
+    "expected_page": 4,
+    "reference_answer": "15 percent"
+  },
+  {
+    "question": "What model is introduced that maximizes mutual information between local node representation and global graph summary to enhance intra-protein information?",
+    "answerable": true,
+    "expected_paper": "Intra-Inter_Graph_Representation_Learning_for_Protein-Protein_Binding_Sites_Prediction.pdf",
+    "expected_page": 1,
+    "reference_answer": "IIGRL"
+  },
+  {
+    "question": "Which RNN-based STGNN model combines an LSTM network with ChebNet?",
+    "answerable": true,
+    "expected_paper": "A_Comprehensive_Survey_on_Graph_Neural_Networks.pdf",
+    "expected_page": 15,
+    "reference_answer": "GCRN"
+  },
+  {
+    "question": "Which signed variational graph auto-encoder did Yang et al. propose to predict protein interactions?",
+    "answerable": true,
+    "expected_paper": "s41598-022-12201-9.pdf",
+    "expected_page": 2,
+    "reference_answer": "S-VGAE"
+  },
+  {
+    "question": "What method is used by Wen Zhong, Changxiang He, Chen Xiao, Yuru Liu, Xiaofei Qin, and Zhensheng Yu for protein\u2013protein interaction prediction?",
+    "answerable": true,
+    "expected_paper": "2404.10450v1.pdf",
+    "expected_page": 4,
+    "reference_answer": "Long-distance dependency combined multi-hop graph neural networks"
+  },
+  {
+    "question": "What two extensions are introduced to the pre-trained PLM ESM-2 in PLM-interact?",
+    "answerable": true,
+    "expected_paper": "plm_interact.pdf",
+    "expected_page": 2,
+    "reference_answer": "Longer permissible sequence lengths in paired masked-language training and implementation of next sentence prediction."
+  },
+  {
+    "question": "How many proteins were identified by MS in the co-fractionation-MS study of mouse brain?",
+    "answerable": true,
+    "expected_paper": "06ppitocomplex.pdf",
+    "expected_page": 6,
+    "reference_answer": "8,389"
+  },
+  {
+    "question": "What type of graph neural network is employed for molecular representation learning in the study by Zhaoning Y and Gao H?",
+    "answerable": true,
+    "expected_paper": "protein_embeddings_gnn.pdf",
+    "expected_page": 15,
+    "reference_answer": "heterogeneous motif graph neural networks"
+  },
+  {
+    "question": "Which complex was identified by Lim et al. using AlphaFold to screen for PPIs among proteins linked to DNA metabolism?",
+    "answerable": true,
+    "expected_paper": "06ppitocomplex.pdf",
+    "expected_page": 10,
+    "reference_answer": "the previously unknown DONSON complex"
+  },
+  {
+    "question": "Which clustering algorithm is used to perform clustering in the proposed multi-class GCN feature extractor approach?",
+    "answerable": true,
+    "expected_paper": "Identifying_Protein_Complexes_in_Protein-Protein_Interaction_Data_Using_Graph_Convolutional_Network.pdf",
+    "expected_page": 1,
+    "reference_answer": "mean shift clustering algorithm"
+  },
+  {
+    "question": "Which library was used to implement the t-SNE plot?",
+    "answerable": true,
+    "expected_paper": "Deep_Neural_Network_and_Extreme_Gradient_Boosting_Based_Hybrid_Classifier_for_Improved_Prediction_of_Protein-Protein_Interaction.pdf",
+    "expected_page": 9,
+    "reference_answer": "scikit-learn"
+  },
+  {
+    "question": "Which technology does the LSTM-PHV model use to convert amino acid sequences?",
+    "answerable": true,
+    "expected_paper": "s13040-025-00457-6.pdf",
+    "expected_page": 7,
+    "reference_answer": "word2vec technology"
+  },
+  {
+    "question": "Which model among TUnA, T-FC, ESM2-MLP, and ESM2-GP has the lowest expected calibration error (ECE)?",
+    "answerable": true,
+    "expected_paper": "tuna.pdf",
+    "expected_page": 5,
+    "reference_answer": "TUnA"
+  },
+  {
+    "question": "What accuracy did the EnsDNN model achieve on the Saccharomyces cerevisiae (core subset) dataset?",
+    "answerable": true,
+    "expected_paper": "s12864-022-08687-2.pdf",
+    "expected_page": 2,
+    "reference_answer": "95.29%"
+  },
+  {
+    "question": "What is the effect on Recall when the GAT mechanism is removed in the DSS-PPI model?",
+    "answerable": true,
+    "expected_paper": "dss-ppi.pdf",
+    "expected_page": 15,
+    "reference_answer": "It leads to a notable drop in Recall (4.09%)"
+  },
+  {
+    "question": "How many peer\u2011reviewed studies were surveyed for PPI prediction methods?",
+    "answerable": true,
+    "expected_paper": "protein_embeddings_gnn.pdf",
+    "expected_page": 14,
+    "reference_answer": ">250"
+  },
+  {
+    "question": "How many parallel threads were used in the generation script on the GPU partition for creating TensorFlow records for the BFD dataset?",
+    "answerable": true,
+    "expected_paper": "ProtTrans_Toward_Understanding_the_Language_of_Life_Through_Self-Supervised_Learning.pdf",
+    "expected_page": 6,
+    "reference_answer": "112 parallel threads"
+  },
+  {
+    "question": "How many interactions were retained from the BIND database after removing protein pairs of B50 amino acids?",
+    "answerable": true,
+    "expected_paper": "01Determining_ProteinProtein_Interaction_Using_Support_Vector_Machine_A_Review.pdf",
+    "expected_page": 7,
+    "reference_answer": "750 interactions"
+  },
+  {
+    "question": "How many samples remained in the training, validation, and test sets after excluding proteins longer than 1000 amino acids for models requiring per-token embeddings?",
+    "answerable": true,
+    "expected_paper": "dl_ppi_0.65.pdf",
+    "expected_page": 2,
+    "reference_answer": "93,719 training, 46,421 validation, 41,100 test"
+  },
+  {
+    "question": "Which new descriptor was developed based on the APAAC descriptor proposed by Chou?",
+    "answerable": true,
+    "expected_paper": "ijms-25-05820.pdf",
+    "expected_page": 12,
+    "reference_answer": "APAACplus"
+  },
+  {
+    "question": "Which two knowledge graphs are used to organize the complex relationships and mechanisms among proteins, drugs, diseases, ribonucleic acid, protein structures, and other biological entities in the KGF-GNN model?",
+    "answerable": true,
+    "expected_paper": "An_End-to-End_Knowledge_Graph_Fused_Graph_Neural_Network_for_Accurate_Protein-Protein_Interactions_Prediction.pdf",
+    "expected_page": 2,
+    "reference_answer": "PAN and PPI Network"
+  },
+  {
+    "question": "What is the capital of France?",
+    "answerable": false,
+    "expected_paper": null,
+    "expected_page": null,
+    "reference_answer": "Papers me nahi mila."
+  },
+  {
+    "question": "Who won the 2022 football world cup?",
+    "answerable": false,
+    "expected_paper": null,
+    "expected_page": null,
+    "reference_answer": "Papers me nahi mila."
+  },
+  {
+    "question": "What is the best recipe for chocolate cake?",
+    "answerable": false,
+    "expected_paper": null,
+    "expected_page": null,
+    "reference_answer": "Papers me nahi mila."
+  },
+  {
+    "question": "How do I train a YOLO model for object detection?",
+    "answerable": false,
+    "expected_paper": null,
+    "expected_page": null,
+    "reference_answer": "Papers me nahi mila."
+  },
+  {
+    "question": "What is the GDP of India?",
+    "answerable": false,
+    "expected_paper": null,
+    "expected_page": null,
+    "reference_answer": "Papers me nahi mila."
+  }
+]
