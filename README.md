@@ -67,3 +67,4 @@ Open `research_rag.ipynb` in Google Colab, mount Drive, add `GROQ_API_KEY` in Co
 Secrets, put PDFs in `data/papers/`, and run all cells.
 
 ## Demo
+[Watch the 1-2 min demo](https://drive.google.com/file/d/1kzaxf0NKKvBVyP7kQf9cWytxW__tqCZ7/view?usp=sharing)
